@@ -258,3 +258,10 @@ ________________________
 
 𝙍𝙪𝙗𝙭 𝙈𝙚𝙨𝙨𝙚𝙣𝙜𝙚𝙧
 ---------------
+
+
+---
+
+## Project overview page
+
+A responsive HTML project overview is available in [project.html](./project.html). It is kept separate from the main application and upstream source files.
